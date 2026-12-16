@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entheogenics – Groene investeringen in provincie Utrecht</title>
+<meta name="description" content="Entheogenics informeert over haar groene investeringen en donaties in de provincie Utrecht: natuur, voedselbossen, groene energie en circulaire landbouw.">
+<style>
+  :root {
+    --green-dark: #1e4d2b;
+    --green: #2e7d4f;
+    --green-light: #e6f2ea;
+    --gold: #c9a24b;
+    --ink: #21302a;
+    --muted: #5a6b62;
+    --white: #ffffff;
+    --bg: #f7faf8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header {
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 18px 0;
+    position: sticky; top: 0; z-index: 10;
+    box-shadow: 0 2px 10px rgba(0,0,0,.18);
+  }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 1.35rem; letter-spacing: .04em; }
+  .brand svg { flex: 0 0 auto; }
+  .brand em { font-style: normal; color: var(--gold); }
+  nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; font-family: system-ui, sans-serif; font-size: .95rem; }
+  nav a { color: var(--white); text-decoration: none; opacity: .85; transition: opacity .2s; }
+  nav a:hover { opacity: 1; text-decoration: underline; }
+
+  /* Hero with photo */
+  .hero {
+    background:
+      linear-gradient(rgba(20,45,28,.72), rgba(20,45,28,.62)),
+      url('assets/header-weerdesteyn.png') center 40% / cover no-repeat,
+      linear-gradient(160deg, var(--green-dark) 0%, var(--green) 100%);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 24px 110px;
+  }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: normal; max-width: 760px; margin: 0 auto 18px; text-shadow: 0 2px 14px rgba(0,0,0,.45); }
+  .hero p { max-width: 620px; margin: 0 auto; font-size: 1.1rem; opacity: .95; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+  .hero .leafrow { display: flex; justify-content: center; gap: 14px; margin-bottom: 28px; }
+  .hero .leafrow span { font-size: 1.6rem; }
+  .hero .credit { display: block; margin-top: 22px; font-family: system-ui, sans-serif; font-size: .75rem; opacity: .75; }
+
+  /* Sections */
+  section { padding: 64px 0; }
+  section.alt { background: var(--white); }
+  .kicker { font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .18em; font-size: .78rem; color: var(--green); font-weight: 600; margin-bottom: 10px; }
+  h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: normal; margin-bottom: 14px; color: var(--green-dark); }
+  .lead { max-width: 720px; color: var(--muted); margin-bottom: 36px; font-size: 1.05rem; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+  .card {
+    background: var(--white);
+    border: 1px solid #dfe9e2;
+    border-radius: 10px;
+    padding: 26px;
+    display: flex; flex-direction: column; gap: 10px;
+    box-shadow: 0 2px 8px rgba(30,77,43,.06);
+  }
+  section.alt .card { background: var(--bg); }
+  .card h3 { font-size: 1.15rem; color: var(--green-dark); font-weight: 600; }
+  .card p { color: var(--muted); font-size: .98rem; flex: 1; }
+  .card a { font-family: system-ui, sans-serif; font-size: .92rem; color: var(--green); text-decoration: none; font-weight: 600; }
+  .card a:hover { text-decoration: underline; }
+  .badge {
+    display: inline-block; font-family: system-ui, sans-serif; font-size: .72rem;
+    background: var(--green-light); color: var(--green-dark);
+    border-radius: 999px; padding: 4px 12px; width: fit-content; font-weight: 600;
+  }
+  .card .logo { width: 100%; max-height: 84px; object-fit: contain; object-position: left center; margin: 2px 0 6px; }
+
+  /* Doel-list */
+  .doelen { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .doelen li { background: var(--white); border-left: 4px solid var(--gold); border-radius: 0 8px 8px 0; padding: 16px 18px; font-size: .98rem; box-shadow: 0 1px 4px rgba(30,77,43,.06); }
+
+  /* Footer */
+  footer { background: var(--green-dark); color: var(--white); padding: 40px 0; margin-top: 40px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-family: system-ui, sans-serif; font-size: .9rem; opacity: .9; }
+  footer a { color: var(--gold); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    nav ul { gap: 14px; font-size: .85rem; }
+    .hero { padding: 64px 20px 72px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <circle cx="17" cy="17" r="16" fill="#c9a24b"/>
+        <path d="M17 26c0-8 0-10 7-16-1 9-3 13-7 16zM17 26c0-8 0-10-7-16 1 9 3 13 7 16z" fill="#fff"/>
+        <rect x="16" y="25" width="2" height="6" rx="1" fill="#fff"/>
+      </svg>
+      <span>Entheo<em>genics</em></span>
+    </div>
+    <nav aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="#over">Over ons</a></li>
+        <li><a href="#investeringen">Investeringen</a></li>
+        <li><a href="#goededoelen">Goede doelen</a></li>
+        <li><a href="#doel">Ons doel</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="leafrow" aria-hidden="true"><span>🌱</span><span>🌳</span><span>🍃</span></div>
+  <h1>Groene investeringen en donaties in de provincie Utrecht</h1>
+  <p>Entheogenics investeert in natuur, voedselbossen, groene energie en circulaire landbouw. Via deze site houden wij u op de hoogte van waar wij in investeren en aan wie wij doneren.</p>
+  <span class="credit">Foto: Landgoed Weerdesteyn-Kleidijk</span>
+</div>
+
+<main>
+  <section id="over">
+    <div class="wrap">
+      <p class="kicker">Wie wij zijn</p>
+      <h2>Over Entheogenics</h2>
+      <p class="lead">Entheogenics zoekt en ondersteunt groene investeringen in de provincie Utrecht. Wij geloven dat kapitaal goed kan worden ingezet voor het behoud en de ontwikkeling van natuur: van aanplant en beheer van landschap en bossen tot voedselbossen, biologische circulaire landbouw, groene energie en groene recreatie. Naast investeringen doen wij structurele donaties aan organisaties die zich inzetten voor natuur en landschap in Utrecht. Neem <a href='contact.html'>contact</a> op voor meer informatie.
+    </div>
+  </section>
+
+  <section id="investeringen" class="alt">
+    <div class="wrap">
+      <p class="kicker">Waar wij in investeren</p>
+      <h2>Huidige investeringen</h2>
+      <p class="lead">Onze huidige portfolio bestaat uit landgoed Weerdesteyn-Kleidijk, met daarin de perenboomgaard Perensteyn in Cothen.</p>
+      <div class="cards">
+        <article class="card">
+          <img class="logo" src="assets/logo-kleidijk.png" alt="Logo Stichting Kleidijk" onerror="this.style.display='none'">
+          <span class="badge">Landgoed &amp; natuurbeheer</span>
+          <h3>Landgoed Weerdesteyn-Kleidijk</h3>
+          <p>Een landgoed in beheer van Stichting Kleidijk, met bos, hoogstamboomgaard, weilanden en een voedselbos in ontwikkeling. Hier wordt gewerkt aan natuurbouw, beheer en herstel van het landschap aan de Utrechtse Heuvelrug.</p>
+          <a href="https://stichtingkleidijk.nl/" target="_blank" rel="noopener">stichtingkleidijk.nl →</a>
+        </article>
+        <article class="card">
+          <img class="logo" src="assets/logo-perensteyn.png" alt="Logo Perensteyn" onerror="this.style.display='none'">
+          <span class="badge">Hoogstamboomgaard</span>
+          <h3>Perensteyn (Cothen)</h3>
+          <p>De hoogstam-perenboomgaard Perensteyn op het landgoed. Elke jarenpluk leveren de bomen peren op, waar sap van wordt gemaakt; recent is een kleinschalig off-grid zonnestroomsysteem geplaatst voor verlichting en kracht op locatie.</p>
+          <a href="https://stichtingkleidijk.nl/category/perensteyn/" target="_blank" rel="noopener">Meer over Perensteyn →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="goededoelen">
+    <div class="wrap">
+      <p class="kicker">Aan wie wij doneren</p>
+      <h2>Huidige goede doelen</h2>
+      <p class="lead">Wij doneren structureel aan organisaties die zich inzetten voor natuur, bos en landschap in de provincie Utrecht.</p>
+      <div class="cards">
+        <article class="card">
+          <img class="logo" src="assets/logo-utrechtslandschap.jpg" alt="Logo Utrechts Landschap" onerror="this.style.display='none'">
+          <span class="badge">Natuur &amp; erfgoed</span>
+          <h3>Utrechts Landschap</h3>
+          <p>Beschermt al sinds 1927 natuur en erfgoed in de provincie Utrecht: bossen, heidevelden, historische landgoederen en molens, ruim 6.000 hectare in beheer.</p>
+          <a href="https://www.utrechtslandschap.nl/" target="_blank" rel="noopener">utrechtslandschap.nl →</a>
+        </article>
+        <article class="card">
+          <img class="logo" src="assets/logo-urgenda.svg" alt="Logo MeerBomenNu" onerror="this.style.display='none'">
+          <span class="badge">Boomplant campagne</span>
+          <h3>MeerBomenNu (Urgenda)</h3>
+          <p>Campagne van Urgenda en Caring Farmers waarbij vrijwilligers elk plantseizoen honderdduizenden jonge bomen en struiken verplanten en gratis uitdelen voor klimaat en biodiversiteit.</p>
+          <a href="https://meerbomen.nu/" target="_blank" rel="noopener">meerbomen.nu →</a>
+        </article>
+        <article class="card">
+          <img class="logo" src="assets/logo-kleidijk.png" alt="Logo Stichting Kleidijk" onerror="this.style.display='none'">
+          <span class="badge">Landgoed &amp; voedselbos</span>
+          <h3>Stichting Kleidijk</h3>
+          <p>Beheert landgoed Weerdesteyn-Kleidijk en de perenboomgaard Perensteyn, met aandacht voor hoogstamfruit, voedselbos, water en kleinschalige groene energie.</p>
+          <a href="https://stichtingkleidijk.nl/" target="_blank" rel="noopener">stichtingkleidijk.nl →</a>
+        </article>
+        <article class="card">
+          <img class="logo" src="assets/logo-npuhr.jpg" alt="Logo Nationaal Park Utrechtse Heuvelrug" onerror="this.style.display='none'">
+          <span class="badge">Nationaal park</span>
+          <h3>Nationaal Park Utrechtse Heuvelrug</h3>
+          <p>Rond 20.000 hectare aaneengesloten bos- en heidegebied op de stuwwal, van Rhenen tot aan de rand van de randstad, in beheer door een samenwerkingsverband van eigenaren en overheden.</p>
+          <a href="https://www.np-utrechtseheuvelrug.nl/" target="_blank" rel="noopener">np-utrechtseheuvelrug.nl →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="doel" class="alt">
+    <div class="wrap">
+      <p class="kicker">Waar wij naar zoeken</p>
+      <h2>Ons doel</h2>
+      <p class="lead">Entheogenics is op zoek naar nieuwe groene investeringen in de provincie Utrecht. Wij zijn met name geïnteresseerd in:</p>
+      <ul class="doelen">
+        <li>Aanplant en beheer van natuur</li>
+        <li>Voedselbossen en hoogstamboomgaarden</li>
+        <li>Groene energie</li>
+        <li>Biologische en circulaire landbouw</li>
+        <li>Groene recreatie</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Entheogenics — Groene investeringen in provincie Utrecht</span>
+    <span>Heeft u een initiatief in de provincie Utrecht? <a href="contact.html">Neem contact op</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

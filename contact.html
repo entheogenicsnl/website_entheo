@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact – Entheogenics</title>
+<meta name="description" content="Neem contact op met Entheogenics over groene investeringen en donaties in de provincie Utrecht.">
+<style>
+  :root {
+    --green-dark: #1e4d2b;
+    --green: #2e7d4f;
+    --green-light: #e6f2ea;
+    --gold: #c9a24b;
+    --ink: #21302a;
+    --muted: #5a6b62;
+    --white: #ffffff;
+    --bg: #f7faf8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header {
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 18px 0;
+    position: sticky; top: 0; z-index: 10;
+    box-shadow: 0 2px 10px rgba(0,0,0,.18);
+  }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 1.35rem; letter-spacing: .04em; }
+  .brand svg { flex: 0 0 auto; }
+  .brand em { font-style: normal; color: var(--gold); }
+  nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; font-family: system-ui, sans-serif; font-size: .95rem; }
+  nav a { color: var(--white); text-decoration: none; opacity: .85; transition: opacity .2s; }
+  nav a:hover { opacity: 1; text-decoration: underline; }
+  nav a[aria-current="page"] { opacity: 1; text-decoration: underline; }
+
+  /* Contact */
+  .contact { padding: 72px 0 80px; }
+  .contact-grid { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: start; }
+  .kicker { font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .18em; font-size: .78rem; color: var(--green); font-weight: 600; margin-bottom: 10px; }
+  h1 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: normal; margin-bottom: 14px; color: var(--green-dark); }
+  .contact p { max-width: 620px; color: var(--muted); margin-bottom: 16px; font-size: 1.05rem; }
+  .portrait {
+    width: 200px; height: 200px; border-radius: 10px; object-fit: cover;
+    border: 1px solid #dfe9e2; box-shadow: 0 2px 10px rgba(30,77,43,.12);
+  }
+  .portrait-placeholder {
+    width: 200px; height: 200px; border-radius: 10px;
+    background: var(--green-light); border: 1px dashed var(--green);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 4rem; color: var(--green); font-family: system-ui, sans-serif;
+  }
+  .contact .naam { font-size: 1.25rem; color: var(--green-dark); font-weight: 600; margin-bottom: 2px; }
+  .contact .functie { font-family: system-ui, sans-serif; font-size: .9rem; color: var(--muted); margin-bottom: 22px; }
+  .mailknop {
+    display: inline-block; font-family: system-ui, sans-serif; font-size: .95rem;
+    background: var(--green-dark); color: var(--white); text-decoration: none;
+    padding: 12px 24px; border-radius: 8px; margin-top: 8px; transition: background .2s;
+  }
+  .mailknop:hover { background: var(--green); }
+
+  /* Footer */
+  footer { background: var(--green-dark); color: var(--white); padding: 40px 0; margin-top: 40px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-family: system-ui, sans-serif; font-size: .9rem; opacity: .9; }
+  footer a { color: var(--gold); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    nav ul { gap: 14px; font-size: .85rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 24px; }
+    .portrait, .portrait-placeholder { width: 140px; height: 140px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <circle cx="17" cy="17" r="16" fill="#c9a24b"/>
+        <path d="M17 26c0-8 0-10 7-16-1 9-3 13-7 16zM17 26c0-8 0-10-7-16 1 9 3 13 7 16z" fill="#fff"/>
+        <rect x="16" y="25" width="2" height="6" rx="1" fill="#fff"/>
+      </svg>
+      <a href="index.html" style="color:inherit;text-decoration:none;"><span>Entheo<em>genics</em></span></a>
+    </div>
+    <nav aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="index.html#over">Over ons</a></li>
+        <li><a href="index.html#investeringen">Investeringen</a></li>
+        <li><a href="index.html#goededoelen">Goede doelen</a></li>
+        <li><a href="index.html#doel">Ons doel</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <!-- Vervang deze regel door: -->
+        <!-- <img class="portrait" src="assets/foto-contact.jpg" alt="Foto van [jouw naam]"> -->
+        <div class="portrait-placeholder" aria-hidden="true">📷</div>
+      </div>
+      <div>
+        <p class="kicker">Contact</p>
+        <h1>Neem contact op</h1>
+        <p>Heeft u een groen initiatief in de provincie Utrecht — van voedselbos tot groene energie — waar Entheogenics iets voor kan betekenen? Of wilt u meer weten over onze investeringen en donaties? Ik hoor graag van u.</p>
+        <p class="naam">[Jouw naam]</p>
+        <p class="functie">Entheogenics</p>
+        <p>U kunt mij bereiken via e-mail. Ik reageer meestal binnen enkele dagen.</p>
+        <a class="mailknop" href="mailto:info@entheogenics.nl">✉ Stuur een e-mail</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Entheogenics — Groene investeringen in provincie Utrecht</span>
+    <span><a href="index.html">← Terug naar home</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
